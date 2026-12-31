@@ -2,6 +2,8 @@ DediOne VPS plans are cheap enough to be interesting and awkward enough to requi
 
 The cheapest special VPS with a clearly visible nonzero stock counter was the **$25.99/year Los Angeles China Optimized plan**, showing **118 available**. Another $25.99 plan in Missouri showed only **1 available**. Stock counters move, so treat those numbers as a snapshot and look again beside the order button.
 
+<img width="3011" height="1574" alt="image" src="https://github.com/user-attachments/assets/19774f76-3c28-4080-af85-5f1d3f1e33a9" />
+
 My short recommendation:
 
 - **You need a machine today for users in mainland China:** start with the $25.99 Los Angeles China Optimized plan, provided 200Mbps unmetered bandwidth and its routing suit your users.
